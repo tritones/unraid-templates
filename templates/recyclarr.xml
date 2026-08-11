@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>recyclarr</Name>
-  <Repository>ghcr.io/recyclarr/recyclarr:latest</Repository>
+  <Repository>ghcr.io/recyclarr/recyclarr:8</Repository>
   <Registry>https://github.com/recyclarr/recyclarr/pkgs/container/recyclarr</Registry>
   <Network>bridge</Network>
   <MyIP/>
@@ -10,6 +10,8 @@
   <Support>https://github.com/recyclarr/recyclarr/issues</Support>
   <Project>https://github.com/recyclarr/recyclarr</Project>
   <Overview>A command-line application that will automatically synchronize recommended settings from TRaSH guides to your Sonarr/Radarr instances.&#xD;
+&#xD;
+As of v8.4.0 the `:latest` tag is no longer supported. Please use a specific version tag instead.
 &#xD;
 As of v2.3.0 the image is rootless and the Nobody user must be passed via the Extra Parameter '--user="99:100"'. The PUID and PGID environment variables are no longer used and must be removed.&#xD;
 &#xD;
@@ -27,6 +29,8 @@ Formerly named "Trash Updater".</Overview>
   <DonateText/>
   <DonateLink/>
   <Description>A command-line application that will automatically synchronize recommended settings from TRaSH guides to your Sonarr/Radarr instances.&#xD;
+&#xD;
+As of v8.4.0 the `:latest` tag is no longer supported. Please use a specific version tag instead.
 &#xD;
 As of v2.3.0 the image is rootless and the Nobody user must be passed via the Extra Parameter '--user="99:100"'. The PUID and PGID environment variables are no longer used and must be removed.&#xD;
 &#xD;
